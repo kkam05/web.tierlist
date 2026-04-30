@@ -1,0 +1,59 @@
+@import 'tailwindcss';
+
+@theme {
+  --font-default: system-ui, -apple-system, sans-serif;
+  --font-primary: var(--font-default);
+
+  --color-surface:      #09090b;
+  --color-surface-card: #18181b;
+
+  --color-border:       rgb(255 255 255 / 10%);
+  --color-border-input: rgb(255 255 255 / 20%);  /* upload / input borders */
+  --color-border-hover: rgb(255 255 255 / 40%);
+
+  --color-overlay-subtle: rgb(255 255 255 /  5%);
+  --color-overlay-light:  rgb(255 255 255 / 10%);
+  --color-overlay-medium: rgb(255 255 255 / 20%);
+  --color-overlay-dark:   rgb(  0   0   0 / 80%);  /* Remove-badge background */
+
+  --color-text-primary: #ffffff;
+  --color-text-sub:     rgb(255 255 255 / 60%);
+  --color-text-muted:   rgb(255 255 255 / 50%);
+  --color-text-dim:     rgb(255 255 255 / 40%);
+  --color-text-faint:   rgb(255 255 255 / 30%);
+  --color-text-ghost:   rgb(255 255 255 / 20%);
+
+  --color-accent:    #818cf8;
+  --color-accent-bg: rgb(30 27 75 / 30%);
+
+  --color-danger:       #f87171;
+  --color-danger-vivid: #dc2626;
+  --color-danger-bg:    rgb(127 29 29 / 40%);  /* hover overlay */
+
+  --color-tier-s:       #f87171;
+  --color-tier-a:       #fb923c;
+  --color-tier-b:       #facc15;
+  --color-tier-c:       #4ade80;
+  --color-tier-d:       #60a5fa;
+  --color-tier-f:       #c084fc;
+  --color-tier-default: #6b7280;  /* added tiers */
+
+  --color-tier-text: #1e1e1e;   /* tier labels */
+
+  --spacing-tier-label: 5rem;
+  --spacing-tier-row:   5rem;
+  --spacing-image-tile: 4rem;
+  --spacing-pool:       6rem;
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background-color: var(--color-surface);
+  color: var(--color-text-primary);
+  font-family: var(--font-primary);
+}
