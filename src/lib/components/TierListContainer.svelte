@@ -3,6 +3,10 @@
 	import TierRow from './TierRow.svelte';
 	import ImagePool from './ImagePool.svelte';
 	import ImageUpload from './ImageUpload.svelte';
+
+	import { resolve } from '$app/paths';
+
+	const currentYear = new Date().getFullYear();
 </script>
 
 <div class="flex min-h-screen flex-col bg-surface text-text-primary">
@@ -58,3 +62,13 @@
 		</section>
 	</main>
 </div>
+
+<footer class="flex flex-col gap-2 p-4 md:p-8 px-8 md:px-16 bg-surface text-text-primary text-sm">
+	<div class="mx-auto flex flex-col items-center justify-between gap-4 md:flex-row">
+		<span>© {currentYear} Kacper Kaminski</span>
+		<div class="flex flex-wrap items-center justify-center gap-4 text-text-dim">
+			<a href={resolve("/privacy")} class="hover:text-text-primary">Privacy Policy</a>
+			<a href="https://github.com" target="_blank" rel="noreferrer" class="hover:text-text-primary">GitHub</a>
+		</div>
+	</div>
+</footer>
