@@ -68,7 +68,7 @@
 		<span>© {currentYear} Kacper Kaminski</span>
 		<div class="flex flex-wrap items-center justify-center gap-4 text-text-dim">
 			<a href={resolve("/privacy")} class="hover:text-text-primary">Privacy Policy</a>
-			<a href="https://github.com" target="_blank" rel="noreferrer" class="hover:text-text-primary">GitHub</a>
+			<a href="https://github.com/kkam05/web.tierlist" target="_blank" rel="noreferrer" class="hover:text-text-primary">GitHub</a>
 		</div>
 	</div>
 </footer>
